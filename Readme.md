@@ -17,7 +17,7 @@ https://github.com/Jesperkemist/PerovskiteTandemDatabase/tree/main/example_JSON_
 https://github.com/Jesperkemist/PerovskiteTandemDatabase/tree/main/schema_defenitions
 
 5) GUI for generating perovskite tandem datafiles implemented in NOMAD.
-https://nomad-lab.eu/prod/v1/oasis/gui/user/uploads
+https://nomad-lab.eu/prod/v1/oasis-b/gui/user/uploads
 
 6) Instructions for using the GUI in NOMAD to generate a perovskite tandem datafile.
 https://jesperkemist.github.io/PerovskiteTandemDatabase/how_to_guides/how_to_guides/
@@ -26,12 +26,12 @@ https://jesperkemist.github.io/PerovskiteTandemDatabase/how_to_guides/how_to_gui
 https://jesperkemist.github.io/PerovskiteTandemDatabase/how_to_guides/how_to_guides/
 
 8) The Perovskite Tandem Database.
-https://nomad-lab.eu/prod/v1/oasis/gui/search/tandem-solar-cells-database (requires log in)
+https://nomad-lab.eu/prod/v1/oasis-b/gui/search/tandem-solar-cells-database (requires log in)
 
 
 9.2 Data availability
 1) All available perovskite tandem data is available in the Perovskite Tandem Database in NOMAD.
-https://nomad-lab.eu/prod/v1/oasis/gui/search/tandem-solar-cells-database (requires log in)
+https://nomad-lab.eu/prod/v1/oasis-b/gui/search/tandem-solar-cells-database (requires log in)
 
 2) A directory of all JSON files comprising the seed dataset are available at:
 https://github.com/Jesperkemist/PerovskiteTandemDatabase/tree/main/seed_dataset
@@ -62,7 +62,7 @@ https://github.com/Jesperkemist/PerovskiteTandemDatabase
 ## How to cite
 If you use this code in your research, we kindly ask that you cite the published paper:
 
-...
+ - H. Näsström et al., A FAIR Framework for Machine-Actionable Perovskite Tandem Solar Cell Data, Energy and Environmental Science
 
 
 ## License
