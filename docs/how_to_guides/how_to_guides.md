@@ -29,4 +29,4 @@ The database is found at:
 
 ### Download and analyse data from the database
 
-- [Download and analys data] (https://github.com/Jesperkemist/PerovskiteTandemDatabase/blob/main/working_with_data_from_the_database.ipynb)
+- [Download and analys data](https://github.com/Jesperkemist/PerovskiteTandemDatabase/blob/main/working_with_data_from_the_database.ipynb)
