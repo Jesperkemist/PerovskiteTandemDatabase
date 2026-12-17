@@ -2,7 +2,7 @@
 
 ### Online interface for generating Perovskite Tandem Datafiles
 
-- [https://nomad-lab.eu/prod/v1/oasis/gui/user](https://nomad-lab.eu/prod/v1/oasis/gui/user)
+- [https://nomad-lab.eu/prod/v1/oasis-b/gui/user](https://nomad-lab.eu/prod/v1/oasis-b/gui/user)
 
 Instructions for how to use the interface
 
@@ -11,8 +11,7 @@ Instructions for how to use the interface
 
 ### The Perovskite Tandem Database
 
-- [Perovskite Tandem Databse](https://nomad-lab.eu/prod/v1/oasis/gui/search/tandem-solar-cells-database)
-- TODO FIX LINK
+- [Perovskite Tandem Databse](https://nomad-lab.eu/prod/v1/oasis-b/gui/search/tandem-solar-cells-database)
 
 ### Related data
 
@@ -31,7 +30,7 @@ The code for this online documentation and for generating figures in the paper d
 ### Papers describing the project
 This project is described in the following publication:
  
- - XXX
+ - H. Näsström et al., A FAIR Framework for Machine-Actionable Perovskite Tandem Solar Cell Data, Energy and Environmental Science
 
 
 ### Related works

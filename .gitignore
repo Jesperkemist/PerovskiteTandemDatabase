@@ -6,3 +6,6 @@ venv/
 instructions.txt
 
 result.json
+
+analyse_seed_dataset_revissio.ipynb
+analyse_seed_dataset_temp.ipynb

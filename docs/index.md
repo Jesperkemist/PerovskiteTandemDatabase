@@ -11,12 +11,11 @@ A core part of the initiative is the development of data schema and guidelines f
 ### Online resources
 There is a database housed by NOMAD for perovskite data files. Associated to the database is a graphical exploration tool for filtering, visualising, and analysing perovskite tandem data files stored in the NOMAD database. Those resources are found at:
 
-- [Perovskite Tandem Databse](https://nomad-lab.eu/prod/v1/oasis/gui/search/tandem-solar-cells-database)
-- TODO FIX LINK
+- [Perovskite Tandem Databse](https://nomad-lab.eu/prod/v1/oasis-b/gui/search/tandem-solar-cells-database)
 
 There is an online interface implemented in NOMAD that can be used to create correctly formatted perovskite data files, which is found at:
 
-- [https://nomad-lab.eu/prod/v1/oasis/gui/user](https://nomad-lab.eu/prod/v1/oasis/gui/user)
+- [https://nomad-lab.eu/prod/v1/oasis-b/gui/user](https://nomad-lab.eu/prod/v1/oasis-b/gui/user)
 
 
 ### Instructions and tutorials
@@ -36,7 +35,7 @@ The code for this online documentation and for generating figures in the paper d
 ### Papers and how to cite
 This project is described in the following publication:
  
- - XXX
+ - H. Näsström et al., A FAIR Framework for Machine-Actionable Perovskite Tandem Solar Cell Data, Energy and Environmental Science
 
 If you find this work useful, we would appreciate if you where to cite that paper
 

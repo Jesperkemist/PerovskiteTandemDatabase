@@ -22,17 +22,11 @@ The instruction is basically the same as this one
 
 ### Navigate the Perovskite Tandem Database
 
-TO DO
-
 The database is found at:
 
-- [Perovskite Tandem Databse](https://nomad-lab.eu/prod/v1/oasis/gui/search/tandem-solar-cells-database)
+- [Perovskite Tandem Databse](https://nomad-lab.eu/prod/v1/oasis-b/gui/search/tandem-solar-cells-database)
 
 
-### Download data from the database
+### Download and analyse data from the database
 
-TO DO
-
-### Analyse data from the database
-
-TO DO
+- [Download and analys data] (https://github.com/Jesperkemist/PerovskiteTandemDatabase/blob/main/working_with_data_from_the_database.ipynb)
