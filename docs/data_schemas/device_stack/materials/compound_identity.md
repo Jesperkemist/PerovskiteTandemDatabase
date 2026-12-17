@@ -1,6 +1,6 @@
 !!! tip "Tip : if the Pubchem cid is available, that is enough to automatically  populate the following key-value pairs. <br/> Often it is enough to provide one of the following data fields to be able to automatically populate the rest"
 
-??? "pup_chem_cid"
+??? "pub_chem_cid"
     The ID number of the compound in the Pubchem database (https://pubchem.ncbi.nlm.nih.gov/).
 
     * type: str
@@ -18,7 +18,7 @@
     * type: str
     * example: "C8H10N4O2"   
 
-??? "smiles"
+??? "smile"
     The canonical SMILES string
 
     * type: str

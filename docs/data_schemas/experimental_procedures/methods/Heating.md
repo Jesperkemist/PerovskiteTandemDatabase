@@ -3,8 +3,8 @@
     The total time of the procedure. 
 
     * type: float
-    * unit: minute
-    * example: 35
+    * unit: s
+    * example: 2100
 
 ### Categorical quantities
 ??? "heating_medium"
@@ -25,7 +25,7 @@
     * example: homebuilt_system        
 
 ### Subsections
-??? "temperature_segments"
+??? "temperature_steps"
     Repeating section. Describing each temperature step in the program
     {% include "data_schemas/experimental_procedures/subsections/temperature_segment.md" %} 
 

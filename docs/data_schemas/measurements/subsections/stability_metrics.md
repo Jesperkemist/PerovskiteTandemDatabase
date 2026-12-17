@@ -73,10 +73,3 @@
     * type: float
     * unit: 'kWh/m^2'
     * example: 230    
-
-??? "energy_yield_average"
-    The yearly average energy yield during the measurement. 
-
-    * type: float
-    * unit: 'kWh/m^2/year'
-    * example: 1100       

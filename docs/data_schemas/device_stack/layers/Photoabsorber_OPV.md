@@ -52,13 +52,6 @@
     * unit: eV
     * example: 2.3
 
-??? "oxidation_potential"
-    The oxidation potential vs the normal hydrogen electrode
-
-    * type: float
-    * unit: V
-    * example: 0.5
-
 ## Subsections
 <!-- ### Deposition procedure -->
 {% include "data_schemas/device_stack/deposition_procedure.md" %}             

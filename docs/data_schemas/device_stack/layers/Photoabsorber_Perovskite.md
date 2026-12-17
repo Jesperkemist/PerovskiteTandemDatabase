@@ -35,7 +35,7 @@
     Section for describing the perovskite composition.
     This section is described in more detail in a separate publication: ...
 
-    ??? "composition_estimation"
+    ??? "composition_estimate"
         A categorical description of how the composition is estimated.  
 
         * type: str
@@ -51,13 +51,13 @@
 
         * type: str
         * options: 
-            * polycrystalline_film
-            * single_crystal
-            * quantum_dots
-            * nano_rods
-            * colloidal_solution
-            * amorphous
-            * other
+            * Polycrystalline film
+            * Single crystal
+            * Quantum dots
+            * Nano rods
+            * Colloidal solution
+            * Amorphous
+            * Other
 
     ??? "dimensionality"
         A categorical description of the dimensionality of the perovskite. “2D/3D” refers to a situation cases where a 2D phase is intermixed with a 3D phase but where the overall composition is given by the value in long_form.          

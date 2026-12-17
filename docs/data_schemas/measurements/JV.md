@@ -49,7 +49,7 @@ Data that describe the type of measurement and on what it has been performed on
     {% include "data_schemas/measurements/subsections/illumination.md" %}
 
 <!-- ### Preconditioning -->
-??? "preconditioning_conditions"
+??? "preconditioned_conditions"
     Details about any preconditioning program done before the measurement
     {% include "data_schemas/measurements/subsections/preconditioning.md" %}
 
@@ -66,14 +66,17 @@ Data that describe the type of measurement and on what it has been performed on
 ### Raw data
 The raw data for the measurement
 The raw data can at the moment not be uploaded directly in the graphical interface. To add raw data, the data needs to be added manually to teh JSON file before being uploaded to NOMAD
-??? "current"
-    A list of the current density trace
-    
-    * type: list of floats
-    * Example: [1, 2, 3, 4, ...]
+??? "raw_data"
+    Subsection containing the raw data.
 
-??? "voltage"
-    A list of the voltage trace
+    ??? "current"
+        A list of the current density trace
     
-    * type: list of floats
-    * Example: [1, 2, 3, 4, ...]
+        * type: list of floats
+        * Example: [1, 2, 3, 4, ...]
+
+    ??? "voltage"
+        A list of the voltage trace
+    
+        * type: list of floats
+        * Example: [1, 2, 3, 4, ...]

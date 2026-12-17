@@ -27,7 +27,7 @@
     * unit: mm/s
     * example: 20
 
-??? "print_height"
+??? "print_heigth"
     The distance from the nozzle and the substrate.
 
     * type: float

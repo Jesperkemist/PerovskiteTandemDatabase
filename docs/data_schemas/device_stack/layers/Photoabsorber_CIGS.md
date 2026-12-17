@@ -35,10 +35,6 @@
         * type: float
         * example: 2
 
-    ## Derived quantities
-    ??? "molecular_formula"
-        The molecular formula. Can be derived automatically based on the stoichiometric coefficients
-
 
 ## Subsections
 <!-- ### Deposition procedure -->
@@ -61,3 +57,6 @@
 
     * type: int
     * example: 3  
+
+??? "molecular_formula"
+    The molecular formula. Can be derived automatically based on the stoichiometric coefficients

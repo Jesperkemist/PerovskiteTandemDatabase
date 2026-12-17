@@ -40,7 +40,7 @@
     * example: homebuilt_system   
 
 ### Subsections
-??? "segments"
+??? "steps"
     Repeating section. Details about the sputtering steps.
     {% include "data_schemas/experimental_procedures/subsections/sputtering_segment.md" %}
 

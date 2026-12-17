@@ -3,8 +3,8 @@
     The total time of the procedure. 
 
     * type: float
-    * unit: minute
-    * example: 60
+    * unit: s
+    * example: 3600
 
 ??? "number_of_sources"
     The number of sources used for the evaporation. 

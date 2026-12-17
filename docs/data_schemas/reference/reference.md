@@ -5,7 +5,7 @@ This section provides the reference information for the source of the data. <br/
 ### Primary data
 Information about the origin of the data and who is providing the data. 
 
-??? "doi"
+??? "DOI_number"
     The DOI number of the source of the data. <br/>
     If the DOI number is provided, additional data can be 
     populated automatically. <br/>

@@ -45,7 +45,7 @@ Data that describe the type of measurement and on what it has been performed on
     {% include "data_schemas/measurements/subsections/environmental_conditions.md" %}
 
 <!-- ### Preconditioning -->
-??? "preconditioning_conditions"
+??? "preconditioned_conditions"
     Details about any preconditioning program done before the measurement
     {% include "data_schemas/measurements/subsections/preconditioning.md" %}    
 
@@ -62,15 +62,17 @@ Data that describe the type of measurement and on what it has been performed on
 ### Raw data
 The raw data for the measurement
 The raw data can at the moment not be uploaded directly in the graphical interface. To add raw data, the data needs to be added manually to teh JSON file before being uploaded to NOMAD
+??? "raw_data"
+    Subsection containing the raw data.
 
-??? "eqe"
-    A list of the eqe trace
+    ??? "eqe"
+        A list of the eqe trace
     
-    * type: list of floats
-    * Example: [1, 2, 3, 4, ...]
+        * type: list of floats
+        * Example: [1, 2, 3, 4, ...]
 
-??? "wavelength"
-    A list of the wavelength trace
+    ??? "wavelength"
+        A list of the wavelength trace
     
-    * type: list of floats
-    * Example: [1, 2, 3, 4, ...]    
+        * type: list of floats
+        * Example: [1, 2, 3, 4, ...]    

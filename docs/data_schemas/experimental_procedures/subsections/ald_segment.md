@@ -2,8 +2,8 @@
     Time of the step. 
 
     * type: float
-    * unit: minute
-    * example: 2
+    * unit: s
+    * example: 120
 
 ??? "chamber_pressure"
     The pressure in the reaction chamber 

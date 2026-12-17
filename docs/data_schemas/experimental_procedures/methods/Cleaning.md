@@ -4,8 +4,8 @@
     The total time of the procedure. 
 
     * type: float
-    * unit: minute
-    * example: 60
+    * unit: s
+    * example: 3600
 
 ### Categorical quantities
 ??? "equipment"

@@ -1,10 +1,10 @@
 ??? "scan_direction"
-    The scan direction of the JV measurement. Forward or reverse. 
+    The scan direction of the JV measurement. Forward or reversed. 
 
     * type: str
     * options: 
         * forward
-        * reverse
+        * reversed
 
 ??? "scan_speed"
     Speed of the voltage scan. 

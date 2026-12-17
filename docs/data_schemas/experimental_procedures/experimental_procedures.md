@@ -34,7 +34,7 @@ The list of procedures will never be compleat. If your technique not is here, pl
     a gas diffusion process 
     {% include "data_schemas/experimental_procedures/methods/IonExchangeByGasDiffusion.md" %}  
 
-??? "SlotDyeCoating"
+??? "SlotDieCoating"
     {% include "data_schemas/experimental_procedures/methods/SlotDyeCoating.md" %} 
 
 ??? "SpinCoating"

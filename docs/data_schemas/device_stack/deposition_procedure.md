@@ -13,10 +13,10 @@
 
         * type: str
         * options:
-            * is_substrate
-            * on_lower_layer
-            * on_upper_layer
-            * laminate_layers
+            * is substrate
+            * on lower layer
+            * on upper layer
+            * laminate layers
             * not-deposited    
 
     ??? "origin"
@@ -71,7 +71,7 @@
                 * IonExchangeByDipping
                 * IonExchangeByGasDiffusion
                 * OzonTreatment
-                * SlotDyeCoating
+                * SlotDieCoating
                 * SpinCoating
                 * SprayCoating
                 * Sputtering

@@ -3,8 +3,8 @@
     The total time of the procedure.
 
     * type: float
-    * unit: minute
-    * example: 15
+    * unit: s
+    * example: 900
 
 ??? "time_in_solution"
     The total time of all the procedure. 

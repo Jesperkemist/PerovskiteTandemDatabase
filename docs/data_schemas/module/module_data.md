@@ -23,17 +23,17 @@ This section provides data needed to describe module properties, if the device i
 
     ??? "subcell_association"
         The subcells that are part of this module. Enumerate the cells from 1 to n, where n is the number of subcells to
-        in the module. Start counting from the bottom. For example, if the module is made of subcells 1 and 2, then the value should be 1,2. <br/>
-        If the module is made of subcells 2 and 3, then the value should be 2,3.
-        For a monolithic module, the values should be 1, .., n, where n is the number of subcells in the device
+        in the module. Start counting from the bottom. For example, if the module is made of subcells 1 and 2, then the value should be [1, 2]. <br/>
+        If the module is made of subcells 2 and 3, then the value should be [2, 3].
+        For a monolithic module, the values should be [1, ..., n], where n is the number of subcells in the device
 
-        * type: str
+        * type: list of integers
         * example: 
-            * '1'
-            * '2'
-            * '1, 2'
-            * '2, 3'
-            * '1, 2, 3'
+            * [1]
+            * [2]
+            * [1, 2]
+            * [2, 3]
+            * [1, 2, 3]
 
     ??? "number_of_cells"
         The number of cells in the module.

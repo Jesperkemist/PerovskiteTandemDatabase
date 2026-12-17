@@ -21,7 +21,7 @@
 {% include "data_schemas/device_stack/materials/components.md" %}
 
 ## Derived properties
-??? "molecular formula"
+??? "molecular_formula"
     GaAs
 
     * type: 

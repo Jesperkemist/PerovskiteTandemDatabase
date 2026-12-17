@@ -12,7 +12,7 @@
     * unit: dimensionless
     * example: 0.95
 
-??? "mole_fraction"
+??? "molar_fraction"
     The mole fraction of the substance
 
     * unit: float

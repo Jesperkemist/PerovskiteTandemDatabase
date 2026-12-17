@@ -6,8 +6,8 @@
         The time it takes to deposit the layer from start to finish.
 
         * type: float
-        * unit: minute
-        * example: 15
+        * unit: s
+        * example: 900
 
     ??? "time_from_last_step"
         The time from the finalization of the last layer 
@@ -44,7 +44,7 @@
                 * IonExchangeByDipping
                 * IonExchangeByGasDiffusion
                 * OzonTreatment
-                * SlotDyeCoating
+                * SlotDieCoating
                 * SpinCoating
                 * SprayCoating
                 * Sputtering

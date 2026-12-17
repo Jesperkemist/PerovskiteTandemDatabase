@@ -3,8 +3,8 @@
     The total time of the procedure.
 
     * type: float
-    * unit: minute
-    * example: 15
+    * unit: s
+    * example: 900
 
 ??? "substrate_temperature"
     The temperature of the substrate during the activity. 

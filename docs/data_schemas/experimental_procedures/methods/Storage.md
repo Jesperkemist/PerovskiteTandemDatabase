@@ -5,8 +5,8 @@ Conditions in the waiting time between deposition steps
     The total time of the procedure. 
 
     * type: float
-    * unit: minute
-    * example: 35
+    * unit: s
+    * example: 2100
 
 ### Sub sections
 ??? "environmental_conditions"
